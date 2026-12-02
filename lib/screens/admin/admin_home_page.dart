@@ -432,6 +432,7 @@ class _AdminHomePageState extends State<AdminHomePage>
         onTap: item.$5,
         child: Ink(
           decoration: BoxDecoration(
+            color: AppColors.surface,
             borderRadius: BorderRadius.circular(20),
             boxShadow: [
               BoxShadow(
